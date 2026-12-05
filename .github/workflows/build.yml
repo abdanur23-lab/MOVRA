@@ -12,6 +12,8 @@ on:
         required: false
       STORE_PASSWORD:
         required: false
+      MOVRA_KEYSTORE_BASE64:
+        required: false
       OAUTH_CLIENT_ID:
         required: false
       CURSEFORGE_API_KEY:
@@ -31,6 +33,7 @@ jobs:
     env:
       KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
       STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
+      MOVRA_KEYSTORE_BASE64: ${{ secrets.MOVRA_KEYSTORE_BASE64 }}
       OAUTH_CLIENT_ID: ${{ secrets.OAUTH_CLIENT_ID }}
       CURSEFORGE_API_KEY: ${{ secrets.CURSEFORGE_API_KEY }}
       LEGAL_DOCS_TOKEN: ${{ secrets.LEGAL_DOCS_TOKEN }}
@@ -85,6 +88,18 @@ jobs:
           echo "Using NDK at $ndk"
           test -f "$ndk/source.properties"
           echo "ANDROID_NDK_HOME=$ndk" >> "$GITHUB_ENV"
+
+      - name: Configure MOVRA release signing
+        if: inputs.variant == 'Release'
+        env:
+          MOVRA_KEYSTORE_BASE64: ${{ secrets.MOVRA_KEYSTORE_BASE64 }}
+          STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
+        run: |
+          set -e
+          test -n "$MOVRA_KEYSTORE_BASE64"
+          echo "$MOVRA_KEYSTORE_BASE64" | base64 --decode > ZalithLauncher/movra-release.jks
+          chmod 600 ZalithLauncher/movra-release.jks
+          keytool -list -keystore ZalithLauncher/movra-release.jks -storepass "$STORE_PASSWORD" -alias movra_release
 
       - name: Build APK for ${{ matrix.arch }}
         run: |
