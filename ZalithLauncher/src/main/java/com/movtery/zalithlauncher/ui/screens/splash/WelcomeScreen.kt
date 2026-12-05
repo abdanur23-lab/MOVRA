@@ -694,6 +694,13 @@ private fun WelcomeIntroduction(
                     text = stringResource(R.string.welcome_screen_intro_core),
                     lineHeight = if (compact) 20.sp else 26.sp
                 )
+                Text(
+                    text = stringResource(R.string.movra_unofficial_notice),
+                    style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.primary,
+                    fontWeight = FontWeight.Bold,
+                    modifier = Modifier.padding(top = 6.dp)
+                )
             }
 
             if (documents.isNotEmpty()) {

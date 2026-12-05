@@ -598,6 +598,15 @@ private fun customDark(
         primary = color,
         isDark = true,
         style = style,
+    ).copy(
+        background = Color.Black,
+        surface = Color.Black,
+        surfaceDim = Color.Black,
+        surfaceContainerLowest = Color.Black,
+        surfaceContainerLow = Color(0xFF090510),
+        surfaceContainer = Color(0xFF0D0815),
+        surfaceContainerHigh = Color(0xFF150D20),
+        surfaceContainerHighest = Color(0xFF1C1229),
     )
 }
 
