@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "files": [
+    {
+      "effective_region": "ID",
+      "data_list": [
+        {
+          "title": "Ketentuan Penggunaan MOVRA",
+          "path": "legal/id/user_agreement.md"
+        },
+        {
+          "title": "Kebijakan Privasi MOVRA",
+          "path": "legal/id/privacy_policy.md"
+        }
+      ]
+    },
+    {
+      "effective_region": "GLOBAL",
+      "data_list": [
+        {
+          "title": "MOVRA Terms of Use",
+          "path": "legal/en/user_agreement.md"
+        },
+        {
+          "title": "MOVRA Privacy Policy",
+          "path": "legal/en/privacy_policy.md"
+        }
+      ]
+    }
+  ]
+}
