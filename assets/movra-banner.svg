@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#05020A"/><stop offset=".55" stop-color="#130827"/><stop offset="1" stop-color="#090313"/></linearGradient>
+<linearGradient id="p"><stop stop-color="#E9D5FF"/><stop offset=".5" stop-color="#C084FC"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
+<radialGradient id="g"><stop stop-color="#A855F7" stop-opacity=".6"/><stop offset="1" stop-color="#A855F7" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+<circle cx="250" cy="210" r="190" fill="url(#g)"/>
+<circle cx="250" cy="210" r="120" fill="none" stroke="#A855F7" stroke-opacity=".5" stroke-width="3"/>
+<path d="M160 290V130h42l48 70 48-70h42v160h-44v-93l-46 65-46-65v93z" fill="url(#p)"/>
+<text x="470" y="205" fill="white" font-family="Arial,sans-serif" font-size="96" font-weight="bold" letter-spacing="8">MOVRA</text>
+<text x="478" y="265" fill="#D8B4FE" font-family="Arial,sans-serif" font-size="27" letter-spacing="3">MINECRAFT JAVA LAUNCHER FOR ANDROID</text>
+<text x="480" y="320" fill="#A78BFA" font-family="Arial,sans-serif" font-size="19" letter-spacing="2">UNOFFICIAL MODIFIED VERSION</text>
+</svg>
